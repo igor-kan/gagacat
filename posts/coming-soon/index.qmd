@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Experimental. Nonsensical. Mad."
+description: "Experimental, nonsensical, mad, and occasionally clever: a playground for fragmentary, absurdist writing."
+author: "Igor Kan"
+date: "2025-08-26"
+categories: ["gagacat"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**gagacat** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://gagacat.substack.com).
+:::
+
+## About gagacat
+
+Experimental, nonsensical, mad, and occasionally clever: a playground for fragmentary, absurdist writing.
+
+## Planned themes
+
+- Experimental writing
+- Absurdism
+- Humor
+- Short fragments
+- Play
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-26
